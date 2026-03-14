@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Computer Quiz</title>
+
+<style>
+body{
+font-family:Arial;
+background:#222;
+color:white;
+text-align:center;
+}
+
+.box{
+background: linear-gradient(rgb(49, 92, 57), blue);
+margin: 50px 90px;
+padding:30px;
+border-radius:50px;
+
+}
+
+.question{
+text-align:left;
+font-size: 30px;
+}
+
+button{
+padding: 15px 40px;
+background-color: rgb(255, 162, 0);
+font-size:16px;
+border-radius: 50px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="box">
+
+<h1>Computer Quiz</h1>
+
+<div class="question">
+<p>1) Brain of computer?</p>
+<input type="radio" name="q1" value="CPU"> CPU<br>
+<input type="radio" name="q1" value="Monitor"> Monitor<br>
+<input type="radio" name="q1" value="Keyboard"> Keyboard<br>
+</div>
+
+<div class="question">
+<p>2) Full form of CPU?</p>
+<input type="radio" name="q2" value="Central Processing Unit"> Central Processing Unit<br>
+<input type="radio" name="q2" value="Central Power Unit"> Central Power Unit<br>
+<input type="radio" name="q2" value="Control Program Unit"> Control Program Unit<br>
+</div>
+
+<div class="question">
+<p>3) Who developed WWW? </p>
+<input type="radio" name="q3" value="Charles Babbage"> Charles Babbage<br>
+<input type="radio" name="q3" value="Timothy Burners lee">Timothy Burners lee<br>
+<input type="radio" name="q3" value="Narendra Modi"> Narendra Modi<br>
+</div>
+
+<div class="question">
+<p>4) Which Tag is used to break line in HTML ?</p>
+<input type="radio" name="q4" value="br tag"> br tag<br>
+<input type="radio" name="q4" value="div tag">div tag<br>
+<input type="radio" name="q4" value="input tag">input tag<br>
+</div>
+
+
+<div class="question">
+<p>5) Which Tag is used for largest heading ?</p>
+<input type="radio" name="q4" value="br tag"> big tag<br>
+<input type="radio" name="q4" value="div tag"> h1 tag<br>
+<input type="radio" name="q4" value="input tag"> head tag<br>
+</div>
+<button onclick="check()">Submit</button>
+
+<h2 id="score"></h3>
+
+</div>
+
+<script>
+
+function check(){
+
+let score=0;
+
+if(document.querySelector('input[name="q1"]:checked')?.value=="CPU") score++;
+if(document.querySelector('input[name="q2"]:checked')?.value=="Central Processing Unit") score++;
+if(document.querySelector('input[name="q3"]:checked')?.value=="Timothy Burners lee") score++;
+if(document.querySelector('input[name="q4"]:checked')?.value=="br tag") score++;
+if(document.querySelector('input[name="q5"]:checked')?.value=="h1 tag") score++;
+
+document.getElementById("score").innerHTML="Score: "+score+" / 5";
+
+}
+
+</script>
+
+</body>
+</html>
